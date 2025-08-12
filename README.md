@@ -228,3 +228,5 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 ---
 
 **Enjoy exploring movies with your new CLI tool!** 🍿
+
+[TMDB CLI Tool](https://roadmap.sh/projects/tmdb-cli)
